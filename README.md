@@ -41,4 +41,4 @@ Uy, Amber Gail C.
 # Activities
 
 ### Summative Assessment 4
-
+[View our Class List With Attendance Checker System](https://github.com/ber11-uy/CS3_2Q_Samat_G2/tree/d39231a5d93538286783101d9591d93183289401/SA%204)
