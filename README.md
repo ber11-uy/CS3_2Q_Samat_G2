@@ -37,3 +37,8 @@ Gamboa, Giovanni Roliz S.
 Uy, Amber Gail C.
 > I'm a chinese spy:p
 
+
+# Activities
+
+### Summative Assessment 4
+
